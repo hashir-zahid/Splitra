@@ -1,0 +1,89 @@
+body {
+  background: rgb(221, 219, 219);
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgb(177, 175, 175);
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.411);
+}
+
+.forms-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.forms-container > div {
+  flex: 1;
+  min-width: 300px;
+}
+
+.left {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 400px;
+  height: 100%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.center {
+  margin: 0 30px;
+}
+
+@media (max-width: 900px) {
+  .left {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .center {
+    margin: 20px 0 0 0;
+  }
+  .app-container {
+    max-width: 100%;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .forms-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .forms-container > div {
+    min-width: 100%;
+  }
+  
+  .app-container {
+    gap: 15px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .left, .center {
+    padding: 15px;
+  }
+  
+  .forms-container {
+    margin: 15px 0;
+    gap: 10px;
+  }
+  
+  body {
+    font-size: 14px;
+  }
+}

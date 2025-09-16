@@ -1,0 +1,41 @@
+.expense-form {
+  padding: 15px;
+  background: #9b9a9a;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.expense-form form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.expense-form input,
+.expense-form select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.expense-form button {
+  padding: 6px 12px;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .expense-form form {
+    flex-direction: column;
+  }
+
+  .expense-form input,
+  .expense-form select,
+  .expense-form button {
+    width: 100%;
+  }
+}

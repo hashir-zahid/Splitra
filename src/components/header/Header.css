@@ -1,0 +1,87 @@
+.header {
+  text-align: center;
+  padding: 20px;
+  background: rgb(221, 219, 219);
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+}
+
+.header input {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.welcome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  flex-wrap: wrap;
+}
+
+.welcome .head-img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.edit-head input {
+  padding: 5px 8px;
+  font-size: 1rem;
+  margin-right: 5px;
+}
+
+.edit-head button {
+  padding: 5px 10px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.save {
+  background-color: #2d7ac7;
+}
+
+.cancel {
+  background-color: rgb(247, 63, 63);
+}
+
+.edit-img {
+  height: 20px;
+  width: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 15px;
+  }
+  .welcome {
+    font-size: 18px;
+    gap: 8px;
+  }
+  .welcome .head-img {
+    height: 50px;
+    width: 50px;
+  }
+  .header input {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .edit-head input {
+    width: 100%;
+    margin: 5px 0;
+  }
+  .edit-head button {
+    width: 48%;
+    margin: 5px 1%;
+  }
+}

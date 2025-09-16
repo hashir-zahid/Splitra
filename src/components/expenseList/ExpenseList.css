@@ -1,0 +1,71 @@
+.expense-list {
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #7b7f81;
+}
+
+.exp-ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.exp-li {
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.404);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.exp-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.exp-li strong {
+  color: #2c3e50;
+}
+
+.exp-extra {
+  font-size: 13px;
+  font-style: italic;
+  color: #333;
+}
+
+.exp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-amount {
+  font-weight: 600;
+  color: #111;
+}
+
+.exp-date {
+  font-size: 13px;
+  color: #555;
+}
+
+.exp-li:nth-child(even) {
+  background: #eef3f7;
+}
+
+@media (max-width: 600px) {
+  .exp-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .exp-date {
+    align-self: flex-end;
+  }
+}

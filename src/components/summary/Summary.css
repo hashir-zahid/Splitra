@@ -1,0 +1,165 @@
+.summary {
+  padding: 15px;
+  border-radius: 8px;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+}
+
+.summary ul {
+  list-style: none;
+  padding: 0;
+}
+
+.exp {
+  border-radius: 15px;
+  padding: 15px;
+  background-color: rgb(119, 198, 243);
+}
+
+.loan-list {
+  list-style: none;
+  padding: 0;
+}
+
+.loan-item {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+  font-size: 17px;
+  gap: 10px;
+  background-color: rgb(245, 159, 102);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.411);
+  border-radius: 10px;
+  padding: 5px 20px;
+  height: 50px;
+  flex-wrap: wrap;
+}
+
+.loan-transaction {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loan-member {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.loan-member img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.loan-arrow {
+  margin: 0 10px;
+  font-size: 16px;
+  color: rgb(7, 192, 115);
+  white-space: pre;
+}
+
+.loan-amount {
+  margin-left: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.balance-member,
+.balance-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c3e50;
+  padding: 6px 12px;
+  border-radius: 12px;
+  margin-top: 2px;
+}
+
+.balance-member {
+  background: #f75f5f;
+}
+
+.balance-head {
+  background: #5beccd;
+}
+
+.balance .member,
+.head {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #4d4646;
+}
+
+.member {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+.head {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  border: 5px solid rgb(44, 40, 40);
+}
+
+.txt {
+  margin-left: 100px;
+  color: rgb(6, 95, 146);
+  font-size: large;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .loan-item {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px;
+  }
+  .txt {
+    margin-left: 0;
+    font-size: medium;
+  }
+  .balance-member,
+  .balance-head {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+  .member {
+    height: 40px;
+    width: 40px;
+  }
+  .head {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary {
+    padding: 10px;
+  }
+  .exp {
+    padding: 10px;
+  }
+  .loan-item {
+    font-size: 15px;
+    padding: 8px;
+  }
+  .loan-arrow {
+    margin: 0 5px;
+    font-size: 14px;
+  }
+  .loan-amount {
+    margin-left: 5px;
+    font-size: 15px;
+  }
+  .txt {
+    font-size: 16px;
+  }
+}
