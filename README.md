@@ -41,7 +41,7 @@ Managing shared expenses in a group is often messy.
 
 Clone the repository and install dependencies:  
 
-    git clone https://github.com/your-username/Splitra.git
+    git clone https://github.com/hashir-zahid/Splitra.git
     cd Splitra
     npm install
     npm run dev
